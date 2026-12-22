@@ -28,3 +28,6 @@ return sum(1 for l in self._livres if l.disponible)
          return False 
      self._livres.remove(livre) 
      return True 
+    def nombre_empruntes(self): 
+        return len(self._livres) - self.nombre_disponibles() 
+pytest
