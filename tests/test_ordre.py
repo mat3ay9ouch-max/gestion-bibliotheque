@@ -12,6 +12,7 @@ def test_un(ressource):
     print("  [test]     test_un utilise", ressource) 
   
   
+@pytest.mark.xfail(reason="échec volontaire pour observer le teardown")
 def test_deux_echoue(ressource): 
     print("  [test]     test_deux_echoue utilise", ressource) 
     assert False, "échec volontaire" 

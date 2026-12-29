@@ -22,3 +22,7 @@ Thumbs.db
 # Journaux
 *.log
 .env
+
+# Outils d'automatisation
+.tox/
+.nox/
