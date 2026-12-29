@@ -29,7 +29,9 @@ observé et les étapes pour le reproduire.
 3. Faites des commits atomiques, avec des messages au format `type: résumé` 
    (`feat`, `fix`, `docs`, `chore`, `test`). 
   
-- Tous les tests doivent passer avant toute demande de revue : `pytest`. 
-- Toute nouvelle fonctionnalité ou correction de bug s'accompagne d'un test. 
-- La couverture ne doit pas descendre sous 80 % : 
-  `pytest --cov=bibliotheque --cov-fail-under=80`.
+- Tous les tests doivent passer avant toute demande de revue : `make test`.
+- Toute nouvelle fonctionnalité ou correction de bug s'accompagne d'un test.
+- La couverture ne doit pas descendre sous 80 % :
+  `make check`.
+- Les commandes du projet passent par le `Makefile` (`make` affiche l'aide) ; ne les
+  copiez pas à la main dans un autre outil, appelez les cibles.
